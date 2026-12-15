@@ -312,10 +312,21 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
   .ribbons::before { background-size: auto 100%; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .ribbons::before { animation: drift 16s ease-in-out infinite alternate; }
-  @keyframes drift {
-    from { transform: translate(-6%, -3%) skewY(-2deg); }
-    to { transform: translate(6%, 4%) skewY(2deg); }
+  .ribbons::before {
+    animation: ribbon-scroll 1s linear var(--scroll-delay, 0s) both paused;
+  }
+  @supports (animation-timeline: scroll(root block)) {
+    .ribbons::before {
+      animation: ribbon-scroll auto linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+  @keyframes ribbon-scroll {
+    0%   { transform: translate3d(-5%, 0, 0) scale(1.02) skewY(-2deg); }
+    28%  { transform: translate3d(6%, -10%, 0) scale(1.2) skewY(3deg); }
+    55%  { transform: translate3d(-7%, -3%, 0) scale(1.1) skewY(-3deg); }
+    80%  { transform: translate3d(5%, -12%, 0) scale(1.24) skewY(2deg); }
+    100% { transform: translate3d(0, -2%, 0) scale(1.06) skewY(0deg); }
   }
 }
 

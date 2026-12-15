@@ -63,3 +63,26 @@ const themes = new IntersectionObserver(entries => {
 document.querySelectorAll('main .section[data-theme], footer[data-theme]').forEach(section => themes.observe(section))
 
 import '@fortawesome/fontawesome-free/css/all.min.css'
+
+// Scrub the same paused keyframes in browsers without scroll timelines.
+const ribbons = document.querySelector<HTMLElement>('.ribbons')
+if (ribbons && !CSS.supports('animation-timeline: scroll(root block)')) {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+  let pending = false
+  function syncRibbons() {
+    if (pending || reduced.matches) return
+    pending = true
+    requestAnimationFrame(() => {
+      pending = false
+      const range = Math.max(1, document.documentElement.scrollHeight - innerHeight)
+      const progress = Math.min(1, Math.max(0, scrollY / range))
+      ribbons?.style.setProperty('--scroll-delay', `-${progress}s`)
+    })
+  }
+  addEventListener('scroll', syncRibbons, { passive: true })
+  addEventListener('resize', syncRibbons)
+  addEventListener('pageshow', syncRibbons)
+  reduced.addEventListener('change', syncRibbons)
+  new ResizeObserver(syncRibbons).observe(document.body)
+  syncRibbons()
+}

@@ -113,7 +113,7 @@ function App() {
     </main>
 
     <footer className="footer" data-theme="emerald">
-      <div className="content-width footer__top"><a href="#top" className="footer__brand"><Wordmark/><span className="footer__tagline">AI-Powered Lab Automation Solutions.</span></a><div className="footer__nav"><div><a href="#solutions">Solutions</a><a href="https://www.linkedin.com/company/labez"><i className="fab fa-linkedin" aria-hidden="true"/> LinkedIn</a><a href="#how-it-works">How It Works</a></div><div><a href="#contact">Contact Us</a><a href="mailto:labez@duck.com"><i className="fas fa-envelope" aria-hidden="true"/> labez@duck.com</a><a href="#faq">FAQs</a></div><div><a href="/privacy.html"><i className="fas fa-shield-alt" aria-hidden="true"/> Privacy notice</a></div></div></div>
+      <div className="content-width footer__top"><a href="#top" className="footer__brand"><Wordmark/><span className="footer__tagline">AI-Powered Lab Automation Solutions.</span></a><div className="footer__nav"><div><a href="#solutions">Solutions</a><a href="https://www.linkedin.com/company/labez"><i className="fab fa-linkedin" aria-hidden="true"/> LinkedIn</a><a href="#how-it-works">How It Works</a></div><div><a href="#contact">Contact Us</a><a href="mailto:labez@duck.com"><i className="fas fa-envelope" aria-hidden="true"/> Email</a><a href="#faq">FAQs</a></div><div><a href="/privacy.html"><i className="fas fa-shield-alt" aria-hidden="true"/> Privacy notice</a></div></div></div>
       <div className="content-width footer__bottom"><span>© {new Date().getFullYear()} LabEZ. All rights reserved.</span></div>
     </footer>
   </div>
