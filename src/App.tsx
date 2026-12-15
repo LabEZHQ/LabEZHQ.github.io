@@ -59,11 +59,10 @@ function App() {
       <section className="hero section" id="top" data-theme="emerald">
         <div className="hero__inner content-width">
           <div className="hero__copy">
-            <h1 className="reveal">AI-Powered<br/><span>Lab Automation</span></h1>
+            <h1 className="reveal">AI-Powered Lab <br/><span>Automation Solutions.</span></h1>
             <p className="hero__lead reveal">Spend less time copying readings, checking spreadsheets and drafting reports.</p>
             <div className="hero__actions reveal"><ButtonLink href="#solutions">Explore Solutions</ButtonLink></div>
           </div>
-          <div className="hero__visual" aria-hidden="true"><Wordmark/></div>
         </div>
       </section>
 
@@ -114,7 +113,7 @@ function App() {
     </main>
 
     <footer className="footer" data-theme="emerald">
-      <div className="content-width footer__top"><a href="#top" className="footer__brand"><Wordmark/><span className="footer__tagline">LAB AUTOMATION</span></a><div className="footer__nav"><div><a href="#solutions">Solutions</a><a href="https://www.linkedin.com/company/labez"><i className="fab fa-linkedin" aria-hidden="true"/> LinkedIn</a><a href="#how-it-works">How It Works</a></div><div><a href="#contact">Contact</a><a href="mailto:mohammedayanmahmood@gmail.com">Email LabEZ</a><a href="#faq">FAQs</a></div><div><a href="/privacy.html">Privacy notice</a></div></div></div>
+      <div className="content-width footer__top"><a href="#top" className="footer__brand"><Wordmark/><span className="footer__tagline">AI-Powered Lab Automation Solutions.</span></a><div className="footer__nav"><div><a href="#solutions">Solutions</a><a href="https://www.linkedin.com/company/labez"><i className="fab fa-linkedin" aria-hidden="true"/> LinkedIn</a><a href="#how-it-works">How It Works</a></div><div><a href="#contact">Contact</a><a href="mailto:mohammedayanmahmood@gmail.com">Email LabEZ</a><a href="#faq">FAQs</a></div><div><a href="/privacy.html">Privacy notice</a></div></div></div>
       <div className="content-width footer__bottom"><span>© {new Date().getFullYear()} LabEZ. All rights reserved.</span></div>
     </footer>
   </div>

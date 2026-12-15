@@ -292,12 +292,6 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
   .browser-stack, .portfolio-window { transform: none; }
 }
 
-.hero__visual .wordmark {
-  width: 96%;
-  display: block;
-  margin: auto;
-  filter: drop-shadow(0 12px 18px #000a);
-}
 .ribbons {
   position: fixed;
   inset: 0;
@@ -323,4 +317,17 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
     from { transform: translate(-6%, -3%) skewY(-2deg); }
     to { transform: translate(6%, 4%) skewY(2deg); }
   }
+}
+
+.hero__inner { grid-template-columns: 1fr; }
+.hero h1 { max-width: 950px; }
+.button, .nav .nav__cta, .button:hover, .nav .nav__cta:hover {
+  background: linear-gradient(110deg, #63e9ad 20%, #82e6cd 47%, #f47ad2 100%);
+  color: #10141b;
+  border: 0;
+  font-weight: 600;
+}
+.button:hover, .nav .nav__cta:hover { filter: brightness(1.09); }
+@media (max-width: 600px) {
+  .hero h1 { font-size: clamp(33px, 9vw, 51px); }
 }

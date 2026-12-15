@@ -1,4 +1,4 @@
-name: Deploy VeritEZ to GitHub Pages
+name: Deploy Lab-EZ to GitHub Pages
 
 on:
   push:
