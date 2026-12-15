@@ -5,7 +5,7 @@ let devServer: ViteDevServer | undefined
 
 export default defineConfig({
   plugins: [react(), {
-    name: 'veritez-static-html',
+    name: 'labez-static-html',
     configureServer(server) { devServer = server },
     async transformIndexHtml(html) {
       if (!devServer) return html
