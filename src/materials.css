@@ -322,7 +322,7 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
 .hero__inner { grid-template-columns: 1fr; }
 .hero h1 { max-width: 950px; }
 .button, .nav .nav__cta, .button:hover, .nav .nav__cta:hover {
-  background: linear-gradient(110deg, #63e9ad 20%, #82e6cd 47%, #f47ad2 100%);
+  background: linear-gradient(110deg, #63e9ad 20%, #82e6cd 47%, #d855af 100%);
   color: #10141b;
   border: 0;
   font-weight: 600;
