@@ -312,9 +312,10 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
   .ribbons::before { background-size: auto 100%; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .ribbons::before {
-    transform: var(--ribbon-position, none);
-    will-change: transform;
+  .ribbons::before { animation: drift 16s ease-in-out infinite alternate; }
+  @keyframes drift {
+    from { transform: translate(-6%, -3%) skewY(-2deg); }
+    to { transform: translate(6%, 4%) skewY(2deg); }
   }
 }
 

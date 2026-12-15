@@ -39,7 +39,7 @@ form.addEventListener('submit', event => {
   event.preventDefault()
   const data = new FormData(form)
   const field = (name: string) => String(data.get(name) ?? '').trim()
-  const subject = encodeURIComponent(`LabEZ lab visit inquiry: ${field('service') || 'Workflow discussion'}`)
+  const subject = encodeURIComponent(`LabEZ laboratory visit inquiry: ${field('service') || 'Workflow discussion'}`)
   const body = encodeURIComponent(`Name: ${field('name')}\nEmail: ${field('email')}\nTopic: ${field('service')}\n\nWorkflow:\n${field('details')}`)
   document.querySelector<HTMLElement>('.form-notice')!.textContent = 'Your email application should open with this draft. Review it and press Send there to contact LabEZ.'
   window.location.href = `mailto:labez@duck.com?subject=${subject}&body=${body}`
@@ -63,31 +63,3 @@ const themes = new IntersectionObserver(entries => {
 document.querySelectorAll('main .section[data-theme], footer[data-theme]').forEach(section => themes.observe(section))
 
 import '@fortawesome/fontawesome-free/css/all.min.css'
-
-// Derive the ribbon pose from page position so reversing the scroll retraces the same path.
-const ribbons = document.querySelector<HTMLElement>('.ribbons')
-if (ribbons) {
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-  let pending = false
-  function syncRibbons() {
-    if (pending || reduced.matches) return
-    pending = true
-    requestAnimationFrame(() => {
-      pending = false
-      const range = Math.max(1, document.documentElement.scrollHeight - innerHeight)
-      const progress = Math.min(1, Math.max(0, scrollY / range))
-      const phase = progress * Math.PI * 4
-      const wave = Math.sin(phase)
-      const rise = (1 - Math.cos(phase)) / 2
-      ribbons?.style.setProperty('--ribbon-position',
-        `translate3d(${wave * 7}%, ${-rise * 11}%, 0) scale(${1.04 + rise * .18}) skewY(${wave * 2}deg)`)
-
-    })
-  }
-  addEventListener('scroll', syncRibbons, { passive: true })
-  addEventListener('resize', syncRibbons)
-  addEventListener('pageshow', syncRibbons)
-  reduced.addEventListener('change', syncRibbons)
-  new ResizeObserver(syncRibbons).observe(document.body)
-  syncRibbons()
-}
