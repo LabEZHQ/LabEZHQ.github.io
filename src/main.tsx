@@ -39,10 +39,10 @@ form.addEventListener('submit', event => {
   event.preventDefault()
   const data = new FormData(form)
   const field = (name: string) => String(data.get(name) ?? '').trim()
-  const subject = encodeURIComponent(`LabEZ project inquiry: ${field('service') || 'New project'}`)
-  const body = encodeURIComponent(`Name: ${field('name')}\nEmail: ${field('email')}\nService: ${field('service')}\n\nProject details:\n${field('details')}`)
+  const subject = encodeURIComponent(`LabEZ lab visit inquiry: ${field('service') || 'Workflow discussion'}`)
+  const body = encodeURIComponent(`Name: ${field('name')}\nEmail: ${field('email')}\nTopic: ${field('service')}\n\nWorkflow:\n${field('details')}`)
   document.querySelector<HTMLElement>('.form-notice')!.textContent = 'Your email application should open with this draft. Review it and press Send there to contact LabEZ.'
-  window.location.href = `mailto:mohammedayanmahmood@gmail.com?subject=${subject}&body=${body}`
+  window.location.href = `mailto:labez@duck.com?subject=${subject}&body=${body}`
 })
 
 const visibleSections = new Set<HTMLElement>()
