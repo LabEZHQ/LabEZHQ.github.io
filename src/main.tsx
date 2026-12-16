@@ -63,3 +63,14 @@ const themes = new IntersectionObserver(entries => {
 document.querySelectorAll('main .section[data-theme], footer[data-theme]').forEach(section => themes.observe(section))
 
 import '@fortawesome/fontawesome-free/css/all.min.css'
+
+// The EZ in the wordmark shifts hue as the page scrolls.
+const root = document.documentElement
+let ticking = false
+const tint = () => {
+  const max = Math.max(1, root.scrollHeight - innerHeight)
+  root.style.setProperty('--ez-hue', `${Math.round((scrollY / max) * 360)}deg`)
+  ticking = false
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(tint) } }, { passive: true })
+tint()

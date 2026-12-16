@@ -47,7 +47,7 @@ const faqs = [
   [ "How do I request a visit?", "Email labez@duck.com with where your lab is and a few lines about the workflow you would like help with." ],
 ]
 function Wordmark() {
-  return <img className="wordmark" src="/labez.png" width="1990" height="552" alt="LabEZ"/>
+  return <span className="wordmark" role="img" aria-label="LabEZ"><img className="wordmark__lab" src="/labez-lab.png" width="1197" height="552" alt=""/><img className="wordmark__ez" src="/labez-ez.png" width="793" height="552" alt=""/></span>
 }
 function ButtonLink({ href, children }: { href: string; children: ReactNode }) {
   return <a className="button" href={href}>{children}</a>

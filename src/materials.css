@@ -348,3 +348,10 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
 .hero__actions { display:flex; gap:12px; flex-wrap:wrap; }
 .button.button--ghost, .button.button--ghost:hover { background: transparent; color: #e5f9ee; border: 1.5px solid #ffffff38; box-shadow: none; }
 .button.button--ghost:hover { border-color: #63e9ad; }
+
+/* Wordmark: Lab stays silver, EZ changes hue with scroll (set in main.tsx) */
+.wordmark { display:inline-flex; align-items:flex-end; height:auto; aspect-ratio:1990 / 552; }
+.wordmark img { display:block; height:100%; width:auto; }
+.wordmark__lab { width:calc(100% * 1197 / 1990) !important; }
+.wordmark__ez { width:calc(100% * 793 / 1990) !important; filter:hue-rotate(var(--ez-hue, 0deg)); transition:filter .15s linear; }
+@media (prefers-reduced-motion: reduce) { .wordmark__ez { transition:none; } }
