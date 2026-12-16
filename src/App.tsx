@@ -19,7 +19,7 @@ function Icon({ name, size = 24 }: { name: IconName; size?: number }) {
 }
 
 const nav = [
-  ['Solutions', '#solutions'], ['FAQs', '#faq'], ['How It Works', '#how-it-works'], ['About', '#about'],
+  ['Apps', '#apps'], ['What We Look At', '#solutions'], ['How It Works', '#how-it-works'], ['FAQs', '#faq'],
 ]
 
 const apps = [
@@ -27,17 +27,24 @@ const apps = [
   ['BioEZ', 'https://github.com/researchbyayan/BioEZ'], ['ChemEZ', 'https://researchbyayan.github.io/ChemEZ/'],
 ]
 
+const appCards = [
+  { name:'MoldEZ', tag:'Mold', href:'https://researchbyayan.github.io/MoldEZ/', blurb:'Measures fungal colonies on Petri dish photos and tracks their growth. Fully offline, for macOS and Windows.' },
+  { name:'WormEZ', tag:'Worm', href:'https://github.com/researchbyayan/WormEZ', blurb:'Tracks larval movement in video and turns each path into measurements.' },
+  { name:'BioEZ', tag:'Bio', href:'https://github.com/researchbyayan/BioEZ', blurb:'A desktop companion for exploring biological structures and concepts.' },
+  { name:'ChemEZ', tag:'Chem', href:'https://researchbyayan.github.io/ChemEZ/', blurb:'An AI chemistry tutor that draws molecules, reactions, mechanisms and spectra as it explains.' },
+]
+
 const services: { icon: IconName; number: string; title: string; blurb: string; link: string }[] = [
-  { icon:'web',number:'01',title:'Data Capture',blurb:'Which readings do you copy by hand from an instrument into a spreadsheet?',link:'#contact' },
-  { icon:'link',number:'02',title:'Workflow Integration',blurb:'Which tools require you to reformat files before you can share them?',link:'#contact' },
-  { icon:'shield',number:'03',title:'Data Review',blurb:'How do you identify missing entries or inconsistent units?',link:'#contact' },
-  { icon:'spark',number:'04',title:'AI-Assisted Reporting',blurb:'Which parts of each report could AI help draft for your review?',link:'#contact' },
+  { icon:'web',number:'01',title:'Data Capture',blurb:'Readings copied by hand from an instrument into a spreadsheet.',link:'#contact' },
+  { icon:'link',number:'02',title:'Connecting Tools',blurb:'Files that have to be reformatted before another program or person can use them.',link:'#contact' },
+  { icon:'shield',number:'03',title:'Data Checks',blurb:'Missing entries, mixed units and typos that someone has to catch by eye.',link:'#contact' },
+  { icon:'spark',number:'04',title:'AI-Assisted Reports',blurb:'The parts of a weekly or final report that AI could draft for you to review.',link:'#contact' },
 ]
 const faqs = [
-  [ "How should we prepare for a visit?", "Select a recurring task and identify its inputs, expected results and review requirements." ],
-  [ "Can we retain our existing software?", "We assess how your current software and file formats support the workflow before recommending changes." ],
-  [ "Do you require laboratory data?", "A brief description of the workflow is sufficient for an initial discussion. Please exclude confidential information." ],
-  [ "How can I request a visit?", "Email labez@duck.com with the location of your laboratory and a brief description of the workflow you would like to discuss." ],
+  [ "How should we prepare for a visit?", "Pick one task your team repeats every week. Note what goes in, what comes out and who checks it." ],
+  [ "Do we have to change our software?", "No. We start from the instruments, programs and file formats you already use, and only suggest changes that clearly save time." ],
+  [ "Do you need our data?", "No. A short description of the workflow is enough for a first conversation. Please leave out anything confidential." ],
+  [ "How do I request a visit?", "Email labez@duck.com with where your lab is and a few lines about the workflow you would like help with." ],
 ]
 function Wordmark() {
   return <img className="wordmark" src="/labez.png" width="1990" height="552" alt="LabEZ"/>
@@ -66,22 +73,34 @@ function App() {
         <div className="hero__inner content-width">
           <div className="hero__copy">
             <h1 className="reveal">AI-Powered Lab <br/><span>Automation Solutions.</span></h1>
-            <p className="hero__lead reveal">We visit research laboratories to observe daily workflows and identify where automation could reduce repetitive work.</p>
-            <div className="hero__actions reveal"><ButtonLink href="#contact">Contact Us</ButtonLink></div>
+            <p className="hero__lead reveal">We visit research labs, watch how the day-to-day work really gets done, and find the repetitive steps that software can take off your hands. We also build desktop apps for the lab.</p>
+            <div className="hero__actions reveal"><ButtonLink href="#contact">Request a visit</ButtonLink><a className="button button--ghost" href="#apps">See our apps</a></div>
           </div>
         </div>
       </section>
 
       <section className="intro section" id="about" data-theme="teal">
         <div className="content-width intro__layout">
-<div className="intro__main reveal"><h2>Less Repetition.<br/><span>More Research.</span></h2><p>Researchers often transfer the same measurements between instruments, spreadsheets and reports. We examine these steps with your team to identify opportunities to reduce manual data entry.</p></div>
-<div className="principles reveal"><div><span>01</span><h3>Repetition</h3><p>Which data must researchers enter more than once?</p></div><div><span>02</span><h3>Delays</h3><p>Which steps cause delays?</p></div><div><span>03</span><h3>Handoffs</h3><p>Which details are difficult to track across teams?</p></div></div>
+<div className="intro__main reveal"><h2>Less Repetition.<br/><span>More Research.</span></h2><p>Too much research time goes into copying the same numbers from instruments to spreadsheets to reports. We sit with your team, map those steps, and find where a small tool could do the busywork.</p></div>
+<div className="principles reveal"><div><span>01</span><h3>Repetition</h3><p>Data that gets typed in more than once.</p></div><div><span>02</span><h3>Delays</h3><p>Steps that hold everything else up.</p></div><div><span>03</span><h3>Handoffs</h3><p>Details that get lost between people.</p></div></div>
+        </div>
+      </section>
+
+      <section className="solutions section" id="apps" data-theme="teal">
+        <div className="content-width">
+          <div className="section-heading reveal"><div><h2>Our Apps</h2><p>Desktop tools for the lab and the classroom. Each one does one job well and runs on your own computer.</p></div></div>
+          <div className="solution-grid">
+            {appCards.map((app) => <a className="solution-card glass-panel reveal" href={app.href} target="_blank" rel="noopener" key={app.name}>
+              <div className="solution-card__body"><h3>{app.name}</h3><p>{app.blurb}</p></div>
+              <span className="solution-card__watermark">{app.tag}</span>
+            </a>)}
+          </div>
         </div>
       </section>
 
       <section className="solutions section" id="solutions" data-theme="blue">
         <div className="content-width">
-          <div className="section-heading reveal"><div><h2>Areas of Assessment</h2><p>We tailor each visit to your research priorities. The following questions guide our assessment.</p></div></div>
+          <div className="section-heading reveal"><div><h2>What We Look At</h2><p>Every visit is shaped around your research. These are the four places we usually find time to save.</p></div></div>
           <div className="solution-grid">
             {services.map((service) => <a className="solution-card glass-panel reveal" href={service.link} key={service.number}>
               <div className="solution-card__icon"><Icon name={service.icon} size={27}/><div className="icon-halo"/></div>
@@ -94,22 +113,22 @@ function App() {
 
 
       <section className="process section" id="how-it-works" data-theme="green">
-        <div className="content-width"><div className="process__intro reveal"><h2>How We Work</h2><p>Each laboratory visit begins with a discussion of your research objectives.</p></div><div className="process-track">
-          <article className="process-step reveal"><div className="process-step__node"><span>01</span><i/></div><h3>Contact Us</h3><p>Please describe your workflow and provide the location of your laboratory.</p></article>
-          <article className="process-step reveal"><div className="process-step__node"><span>02</span><i/></div><h3>Review the Workflow</h3><p>During the visit, we observe a routine task and ask your team which steps require the most time.</p></article>
-          <article className="process-step reveal"><div className="process-step__node"><span>03</span><i/></div><h3>Evaluate Opportunities</h3><p>Together, we assess whether automation could save time while preserving the checks your research requires.</p></article>
+        <div className="content-width"><div className="process__intro reveal"><h2>How It Works</h2><p>Three simple steps, starting with a conversation about your research.</p></div><div className="process-track">
+          <article className="process-step reveal"><div className="process-step__node"><span>01</span><i/></div><h3>Get in Touch</h3><p>Tell us where your lab is and which task eats the most time.</p></article>
+          <article className="process-step reveal"><div className="process-step__node"><span>02</span><i/></div><h3>We Visit</h3><p>We watch the task as it happens and ask your team where the time goes.</p></article>
+          <article className="process-step reveal"><div className="process-step__node"><span>03</span><i/></div><h3>We Suggest</h3><p>Together we decide what is worth automating, keeping every check your research depends on.</p></article>
         </div></div>
       </section>
 
       <section className="faq section" id="faq" data-theme="blue">
-        <div className="content-width faq__layout"><div className="faq__intro reveal"><h2>Common Questions</h2><p>Preparing for a laboratory visit.</p></div><div className="faq-list reveal">{faqs.map(([question, answer], i) => <article className="faq-item" key={question}><h3><button type="button" aria-expanded="false" aria-controls={`faq-answer-${i}`}><span>{question}</span><i aria-hidden="true">+</i></button></h3><div className="faq-item__answer" id={`faq-answer-${i}`} hidden><p>{answer}</p></div></article>)}</div></div>
+        <div className="content-width faq__layout"><div className="faq__intro reveal"><h2>Common Questions</h2><p>Getting ready for a visit.</p></div><div className="faq-list reveal">{faqs.map(([question, answer], i) => <article className="faq-item" key={question}><h3><button type="button" aria-expanded="false" aria-controls={`faq-answer-${i}`}><span>{question}</span><i aria-hidden="true">+</i></button></h3><div className="faq-item__answer" id={`faq-answer-${i}`} hidden><p>{answer}</p></div></article>)}</div></div>
       </section>
 
       <section className="contact section" id="contact" data-theme="emerald">
-        <div className="content-width contact__layout"><div className="contact__copy reveal"><h2>Tell Us About<br/><span>Your Workflow</span></h2><p>Please describe a routine task and any challenges your team encounters. To request a visit, include your laboratory location and preferred meeting times.</p><div className="contact__direct"><div><a href="mailto:labez@duck.com">labez@duck.com</a></div></div><div className="contact__note"><i/>Review and send the draft in your email application.</div></div>
+        <div className="content-width contact__layout"><div className="contact__copy reveal"><h2>Tell Us About<br/><span>Your Workflow</span></h2><p>Tell us about a routine task and what makes it slow. To request a visit, add where your lab is and a few times that suit you.</p><div className="contact__direct"><div><a href="mailto:labez@duck.com">labez@duck.com</a></div></div><div className="contact__note"><i/>Review and send the draft in your email application.</div></div>
           <form className="contact-form glass-panel reveal" action="mailto:labez@duck.com" method="post" encType="text/plain">
             <div className="form-row"><label>Your name<input name="name" autoComplete="name" placeholder="Full name" required/></label><label>Email address<input name="email" type="email" autoComplete="email" placeholder="Your email address" required/></label></div>
-            <label>What would you like to discuss?<select name="service" defaultValue="" required><option value="" disabled>Choose a topic</option><option>Invite LabEZ to visit</option>{services.map(item => <option key={item.number}>{item.title}</option>)}<option>Something else</option></select></label>
+            <label>What would you like to discuss?<select name="service" defaultValue="" required><option value="" disabled>Choose a topic</option><option>Invite LabEZ to visit</option><option>One of our apps</option>{services.map(item => <option key={item.number}>{item.title}</option>)}<option>Something else</option></select></label>
             <label>Your workflow<textarea name="details" rows={4} placeholder="Describe the steps involved and any recurring delays." required/></label>
             <div className="contact-form__bottom"><button className="button" type="submit">Open email draft</button><small>No information is submitted or stored by this form.</small></div>
             <p className="form-notice" role="status" aria-live="polite"/>
@@ -119,7 +138,7 @@ function App() {
     </main>
 
     <footer className="footer" data-theme="emerald">
-      <div className="content-width footer__top"><a href="#top" className="footer__brand"><Wordmark/><span className="footer__tagline">AI-Powered Lab Automation Solutions.</span></a><div className="footer__nav"><div><a href="#solutions">Solutions</a><a href="https://www.linkedin.com/company/labez"><i className="fab fa-linkedin" aria-hidden="true"/> LinkedIn</a><a href="#how-it-works">How It Works</a></div><div><a href="#contact">Contact Us</a><a href="mailto:labez@duck.com"><i className="fas fa-envelope" aria-hidden="true"/> Email</a><a href="#faq">FAQs</a></div><div><a href="/privacy.html"><i className="fas fa-shield-alt" aria-hidden="true"/> Privacy notice</a></div></div></div>
+      <div className="content-width footer__top"><a href="#top" className="footer__brand"><Wordmark/><span className="footer__tagline">AI-Powered Lab Automation Solutions.</span></a><div className="footer__nav"><div><a href="#apps">Apps</a><a href="https://www.linkedin.com/company/labez"><i className="fab fa-linkedin" aria-hidden="true"/> LinkedIn</a><a href="#how-it-works">How It Works</a></div><div><a href="#contact">Contact Us</a><a href="mailto:labez@duck.com"><i className="fas fa-envelope" aria-hidden="true"/> Email</a><a href="#faq">FAQs</a></div><div><a href="/privacy.html"><i className="fas fa-shield-alt" aria-hidden="true"/> Privacy notice</a></div></div></div>
       <div className="content-width footer__bottom"><span>© {new Date().getFullYear()} LabEZ. All rights reserved.</span></div>
     </footer>
   </div>

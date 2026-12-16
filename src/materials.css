@@ -331,3 +331,20 @@ html[data-theme="green"] { --honeycomb-tone: #a6c779; }
 @media (max-width: 600px) {
   .hero h1 { font-size: clamp(33px, 9vw, 51px); }
 }
+
+/* Buttons: Lexend, 16px semibold, fully rounded (matches MoldEZ) */
+.button, .nav .nav__cta, .contact-form .button {
+  font-family: 'Lexend', ui-sans-serif, system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -.005em;
+  min-height: 50px;
+  padding: 0 28px;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgb(99 233 173 / .22);
+}
+.nav .nav__cta { font-size: 14px; min-height: 44px; padding: 0 22px; box-shadow: none; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgb(99 233 173 / .3); }
+.hero__actions { display:flex; gap:12px; flex-wrap:wrap; }
+.button.button--ghost, .button.button--ghost:hover { background: transparent; color: #e5f9ee; border: 1.5px solid #ffffff38; box-shadow: none; }
+.button.button--ghost:hover { border-color: #63e9ad; }
