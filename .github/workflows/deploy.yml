@@ -1,4 +1,4 @@
-name: Deploy Lab-EZ to GitHub Pages
+name: Deploy LabEZHQ to GitHub Pages
 
 on:
   push:
