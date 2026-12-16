@@ -22,6 +22,11 @@ const nav = [
   ['Solutions', '#solutions'], ['FAQs', '#faq'], ['How It Works', '#how-it-works'], ['About', '#about'],
 ]
 
+const apps = [
+  ['MoldEZ', 'https://researchbyayan.github.io/MoldEZ/'], ['WormEZ', 'https://github.com/researchbyayan/WormEZ'],
+  ['BioEZ', 'https://github.com/researchbyayan/BioEZ'], ['ChemEZ', 'https://researchbyayan.github.io/ChemEZ/'],
+]
+
 const services: { icon: IconName; number: string; title: string; blurb: string; link: string }[] = [
   { icon:'web',number:'01',title:'Data Capture',blurb:'Which readings do you copy by hand from an instrument into a spreadsheet?',link:'#contact' },
   { icon:'link',number:'02',title:'Workflow Integration',blurb:'Which tools require you to reformat files before you can share them?',link:'#contact' },
@@ -49,6 +54,7 @@ function App() {
         <a className="nav__brand" href="#top" aria-label="LabEZ home"><Wordmark/></a>
         <button className="nav__toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span/><span/></button>
         <div className="nav__links" id="nav-links">
+          <div className="nav__apps" aria-label="LabEZ apps">{apps.map(([label, href]) => <a key={label} href={href} target="_blank" rel="noopener">{label}</a>)}</div>
           {nav.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
           <a className="nav__cta" href="#contact">Contact Us</a>
         </div>
