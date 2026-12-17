@@ -24,7 +24,7 @@ const nav = [
 
 const appCards = [
   { name:'MoldEZ', icon:'/apps/moldez.png', href:'https://researchbyayan.github.io/MoldEZ/', blurb:'Measures fungal colonies in Petri dish photos and tracks their growth over time.' },
-  { name:'WormEZ', icon:'/apps/wormez.svg', href:'https://researchbyayan.github.io/WormEZ/', blurb:'Tracks larval movement in video and turns each path into measurements.' },
+  { name:'WormEZ', icon:'/apps/wormez.png', href:'https://researchbyayan.github.io/WormEZ/', blurb:'Tracks larval movement in video and turns each path into measurements.' },
   { name:'BioEZ', icon:'/apps/bioez.png', href:'https://github.com/researchbyayan/BioEZ', blurb:'Explores biological structures and concepts through interactive visuals.', soon:true },
   { name:'ChemEZ', icon:'/apps/chemez.png', href:'https://researchbyayan.github.io/ChemEZ/', blurb:'Draws molecules, reactions, mechanisms and spectra as it explains chemistry.' },
 ]
