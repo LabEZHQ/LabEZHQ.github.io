@@ -22,16 +22,11 @@ const nav = [
   ['Apps', '#apps'], ['What We Look At', '#solutions'], ['How It Works', '#how-it-works'], ['FAQs', '#faq'],
 ]
 
-const apps = [
-  ['MoldEZ', 'https://researchbyayan.github.io/MoldEZ/'], ['WormEZ', 'https://github.com/researchbyayan/WormEZ'],
-  ['BioEZ', 'https://github.com/researchbyayan/BioEZ'], ['ChemEZ', 'https://researchbyayan.github.io/ChemEZ/'],
-]
-
 const appCards = [
-  { name:'MoldEZ', tag:'Mold', href:'https://researchbyayan.github.io/MoldEZ/', blurb:'Measures fungal colonies on Petri dish photos and tracks their growth. Fully offline, for macOS and Windows.' },
-  { name:'WormEZ', tag:'Worm', href:'https://github.com/researchbyayan/WormEZ', blurb:'Tracks larval movement in video and turns each path into measurements.' },
-  { name:'BioEZ', tag:'Bio', href:'https://github.com/researchbyayan/BioEZ', blurb:'A desktop companion for exploring biological structures and concepts.' },
-  { name:'ChemEZ', tag:'Chem', href:'https://researchbyayan.github.io/ChemEZ/', blurb:'An AI chemistry tutor that draws molecules, reactions, mechanisms and spectra as it explains.' },
+  { name:'MoldEZ', icon:'/apps/moldez.png', href:'https://researchbyayan.github.io/MoldEZ/', blurb:'Measures fungal colonies in Petri dish photos and tracks their growth over time.' },
+  { name:'WormEZ', icon:'/apps/wormez.svg', href:'https://researchbyayan.github.io/WormEZ/', blurb:'Tracks larval movement in video and turns each path into measurements.' },
+  { name:'BioEZ', icon:'/apps/bioez.png', href:'https://github.com/researchbyayan/BioEZ', blurb:'Explores biological structures and concepts through interactive visuals.', soon:true },
+  { name:'ChemEZ', icon:'/apps/chemez.png', href:'https://researchbyayan.github.io/ChemEZ/', blurb:'Draws molecules, reactions, mechanisms and spectra as it explains chemistry.' },
 ]
 
 const services: { icon: IconName; number: string; title: string; blurb: string; link: string }[] = [
@@ -61,7 +56,6 @@ function App() {
         <a className="nav__brand" href="#top" aria-label="LabEZ home"><Wordmark/></a>
         <button className="nav__toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span/><span/></button>
         <div className="nav__links" id="nav-links">
-          <div className="nav__apps" aria-label="LabEZ apps">{apps.map(([label, href]) => <a key={label} href={href} target="_blank" rel="noopener">{label}</a>)}</div>
           {nav.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
           <a className="nav__cta" href="#contact">Contact Us</a>
         </div>
@@ -91,8 +85,8 @@ function App() {
           <div className="section-heading reveal"><div><h2>Our Apps</h2><p>Desktop tools for the lab and the classroom. Each one does one job well and runs on your own computer.</p></div></div>
           <div className="solution-grid">
             {appCards.map((app) => <a className="solution-card glass-panel reveal" href={app.href} target="_blank" rel="noopener" key={app.name}>
-              <div className="solution-card__body"><h3>{app.name}</h3><p>{app.blurb}</p></div>
-              <span className="solution-card__watermark">{app.tag}</span>
+              <div className="solution-card__body"><div className="solution-card__head"><img className="solution-card__logo" src={app.icon} alt="" width="52" height="52"/><h3>{app.name}</h3></div><p>{app.blurb}</p></div>
+              {app.soon && <span className="soon-badge"><span className="soon-badge__cone" aria-hidden="true">🚧</span>Under construction</span>}
             </a>)}
           </div>
         </div>

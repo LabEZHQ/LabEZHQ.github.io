@@ -2265,3 +2265,9 @@ main > .section:not(.hero) {
     font-size:12px
   }
 }
+.solution-card__head { display:flex; align-items:center; gap:16px }
+.solution-card__logo { width:52px; height:52px; border-radius:12px; object-fit:contain; flex:none }
+.soon-badge { align-self:flex-start; display:inline-flex; align-items:center; gap:8px; margin-top:22px; padding:7px 13px 7px 10px; border:1px solid #ffc94d40; border-radius:999px; background:#ffc94d12; color:#ffd77a; font-size:13px }
+.soon-badge__cone { display:inline-block; animation:soon-bob 1.8s ease-in-out infinite }
+@keyframes soon-bob { 0%,100% { transform:translateY(0) rotate(-6deg) } 50% { transform:translateY(-3px) rotate(6deg) } }
+@media (prefers-reduced-motion:reduce) { .soon-badge__cone { animation:none } }
