@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChemEZ | See the Chemistry</title>
+  <meta name="description" content="ChemEZ is a desktop AI chemistry tutor that draws molecules, reactions, mechanisms and spectra right into its explanations. For Mac and Windows.">
+  <meta name="theme-color" content="#070b09">
+  <meta property="og:title" content="ChemEZ 0.1.4">
+  <meta property="og:description" content="Your desktop AI chemistry tutor. Structures, reactions, mechanisms and spectra, drawn into every answer.">
+  <meta property="og:image" content="https://labezhq.onrender.com/chemez/img/03-sn2.jpg">
+  <link rel="icon" type="image/png" href="/chemez/assets/logo.png">
+  <link rel="apple-touch-icon" href="/chemez/assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/chemez/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="ChemEZ home"><img src="/chemez/assets/logo.png" alt="" width="30" height="30"><span class="wordmark">Chem<svg class="ez-mark" viewBox="330.364 589.813 55.472 35.047" aria-hidden="true"><path d="M330.364 589.813H385.836V595.604L366.421 618.669H385.836V624.86H330.364V589.813ZM338.044 596.004H376.129L356.927 618.669H338.044V609.683H356.18L362.26 603.393H338.044V596.004Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/></svg></span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#features">Features</a>
+    <a href="#how">How It Works</a>
+    <a href="#tour">Tour</a>
+    <a href="#download">Download</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://github.com/researchbyayan/ChemEZ" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <a class="btn btn-sm" href="#download">Download</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Don’t Just Read It.<br><span class="grad">See the Chemistry.</span></h1>
+      <p class="lede">Your desktop AI chemistry tutor. Molecular structures, reaction schemes, curved-arrow mechanisms and spectra, drawn right into the explanation.</p>
+      <div class="cta-row">
+        <a class="btn" href="#download">Download free</a>
+        <a class="btn btn-ghost" href="#tour">Take the tour</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>24</strong> mechanism families</li>
+        <li><strong>IR · NMR · MS</strong> spectra</li>
+        <li><strong>Mac · Windows</strong></li>
+      </ul>
+    </div>
+    <div class="hero-shot">
+      <div class="window"><div class="window-bar"><i></i><i></i><i></i></div>
+        <img src="/chemez/img/03-sn2.jpg" alt="ChemEZ explaining the SN2 reaction of hydroxide and bromomethane, with curved arrows, lone pairs and an SN2 badge" width="1600" height="1000">
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="head">
+      <p class="eyebrow">Features</p>
+      <h2>Chemistry Has a Visual Language.</h2>
+      <p class="sub">ChemEZ brings it into the conversation.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><span class="ic">⬡</span><h3>Start with the Molecule</h3><p>Validated 2D drawings, IUPAC names and formulas, with functional groups, partial charges and a 3D view one click away.</p></article>
+      <article class="card"><span class="ic">→</span><h3>Follow the Transformation</h3><p>Reactants, products, reagents and conditions together in one readable reaction scheme.</p></article>
+      <article class="card"><span class="ic">↷</span><h3>Follow the Electrons</h3><p>Step-by-step mechanisms with curved arrows, lone pairs and formal charges. 24 labelled families, with fishhook arrows for radicals.</p></article>
+      <article class="card"><span class="ic">⇄</span><h3>See Every Contributor</h3><p>Resonance structures drawn side by side, with the electron movement that links them and the hybrid they describe.</p></article>
+      <article class="card"><span class="ic">∿</span><h3>Read the Peaks</h3><p>IR, ¹H and ¹³C NMR and mass spectra plotted from the answer’s peak tables, with labelled peaks you can highlight.</p></article>
+      <article class="card"><span class="ic">✦</span><h3>Your Model, Your Pace</h3><p>Quick Answer, Explain or Mechanism modes. Connect Gemini, OpenAI, Anthropic, NVIDIA, OpenRouter or any compatible endpoint.</p></article>
+    </div>
+  </section>
+
+  <section id="how" class="section tint">
+    <div class="head">
+      <p class="eyebrow">How It Works</p>
+      <h2>Open. Connect. Ask.</h2>
+    </div>
+    <ol class="steps">
+      <li><span>1</span><h3>Install</h3><p>Download ChemEZ for your computer. The chemistry runtime is bundled, so there is no Python or Node.js to set up.</p></li>
+      <li><span>2</span><h3>Connect</h3><p>Open Model &amp; API in Settings and sign in to OpenRouter or paste your own API key.</p></li>
+      <li><span>3</span><h3>Ask</h3><p>Type any chemistry question, attach an image, or press / for focused commands.</p></li>
+      <li><span>4</span><h3>See It</h3><p>Structures, schemes, mechanisms and spectra appear inside the answer, checked by RDKit.</p></li>
+    </ol>
+  </section>
+
+  <section id="tour" class="section">
+    <div class="head">
+      <p class="eyebrow">Tour</p>
+      <h2>A Closer Look.</h2>
+      <p class="sub">Screenshots from ChemEZ 0.1.4 on macOS. Every drawing is rendered by the app itself.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-i="0">Molecules</button>
+      <button role="tab" aria-selected="false" data-i="1">Structure Explorer</button>
+      <button role="tab" aria-selected="false" data-i="2">Reactions</button>
+      <button role="tab" aria-selected="false" data-i="3">Mechanisms</button>
+      <button role="tab" aria-selected="false" data-i="4">Resonance</button>
+      <button role="tab" aria-selected="false" data-i="5">Spectra</button>
+      <button role="tab" aria-selected="false" data-i="6">Workspace</button>
+    </div>
+    <figure class="tour">
+      <div class="window"><div class="window-bar"><i></i><i></i><i></i></div><img id="tour-img" src="/chemez/img/01-aspirin.jpg" alt="" width="1600" height="1000"></div>
+      <figcaption id="tour-cap"></figcaption>
+    </figure>
+  </section>
+
+  <section class="section tint">
+    <div class="head">
+      <p class="eyebrow">Under the Hood</p>
+      <h2>Checked Chemistry, Not Just Pictures.</h2>
+    </div>
+    <div class="split">
+      <div>
+        <p>ChemEZ is a desktop app built with Electron and React, with a bundled Python chemistry engine. RDKit validates every supported structure, formula, charge and stereocentre before it is drawn, and supported electron-flow steps get extra checks.</p>
+        <p>Unit conversions, formula masses and equation balancing run locally before the model answers. Cited papers resolve to DOI links through Crossref, sending only the citation title.</p>
+      </div>
+      <ul class="chips">
+        <li>RDKit</li><li>3Dmol.js</li><li>KaTeX</li><li>FastAPI</li><li>Electron</li><li>React</li><li>Apple silicon native</li><li>Intel Mac</li><li>Windows 10 / 11</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download" class="section">
+    <div class="head">
+      <p class="eyebrow">Download</p>
+      <h2>Get ChemEZ 0.1.4</h2>
+      <p class="sub">Free and open source. Pick the build for your computer.</p>
+    </div>
+    <div class="dl-grid">
+      <a class="dl" href="https://github.com/researchbyayan/ChemEZ/releases/download/0.1.4/ChemEZ-0.1.4-mac-arm64.dmg"><span class="os">macOS</span><strong>Apple Silicon</strong><small>macOS 14 or later · .dmg</small><em>Download</em></a>
+      <a class="dl" href="https://github.com/researchbyayan/ChemEZ/releases/download/0.1.4/ChemEZ-0.1.4-mac-x64.dmg"><span class="os">macOS</span><strong>Intel</strong><small>macOS 14 or later · .dmg</small><em>Download</em></a>
+      <a class="dl" href="https://github.com/researchbyayan/ChemEZ/releases/download/0.1.4/ChemEZ-0.1.4-win-x64.exe"><span class="os">Windows</span><strong>64-bit</strong><small>Windows 10 and 11 · installer</small><em>Download</em></a>
+    </div>
+    <p class="note">These builds are unsigned, so macOS and Windows may show a warning the first time. Read the <a href="https://github.com/researchbyayan/ChemEZ/releases/tag/0.1.4" target="_blank" rel="noopener">release notes and opening steps</a> before installing. ChemEZ offers new versions in the app, at most once a week. <a href="https://github.com/researchbyayan/ChemEZ/releases/download/0.1.4/SHA256SUMS.txt">SHA256 checksums</a>.</p>
+  </section>
+
+  <section id="faq" class="section tint">
+    <div class="head"><p class="eyebrow">FAQ</p><h2>Common Questions.</h2></div>
+    <div class="faq">
+      <details><summary>Do I need an API key?</summary><p>You need a model to answer. Sign in to OpenRouter from Settings, or connect your own key for Gemini, OpenAI, Anthropic, NVIDIA or a compatible endpoint. Pricing and quotas depend on the provider.</p></details>
+      <details><summary>Where are my chats stored?</summary><p>Chats, drawings, images and settings stay on your device. Your chosen provider receives the question and the context it needs. See <a href="https://github.com/researchbyayan/ChemEZ/blob/main/docs/PRIVACY.md" target="_blank" rel="noopener">data handling</a>.</p></details>
+      <details><summary>Can I trust the drawings?</summary><p>ChemEZ checks that every supported structure is valid. A valid drawing does not prove that an AI-proposed reaction or mechanism is correct, so check important chemistry against reliable sources.</p></details>
+      <details><summary>Does ChemEZ read images?</summary><p>Yes. Attach, paste or drop an image. A capable chat model reads it directly, or you can set a separate image reader in Settings.</p></details>
+      <details><summary>How do I report a bug?</summary><p>Open an issue on <a href="https://github.com/researchbyayan/ChemEZ/issues" target="_blank" rel="noopener">GitHub</a>.</p></details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div><h2>Ready to See Your First Mechanism?</h2><p>Install, connect a model, and try “Show benzene’s resonance contributors.”</p></div>
+    <a class="btn btn-light" href="#download">Download ChemEZ</a>
+  </section>
+</main>
+
+<footer>
+  <a class="brand" href="#top"><img src="/chemez/assets/logo.png" alt="" width="24" height="24"><span class="wordmark">Chem<svg class="ez-mark" viewBox="330.364 589.813 55.472 35.047" aria-hidden="true"><path d="M330.364 589.813H385.836V595.604L366.421 618.669H385.836V624.86H330.364V589.813ZM338.044 596.004H376.129L356.927 618.669H338.044V609.683H356.18L362.26 603.393H338.044V596.004Z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/></svg></span></a>
+  <p>Built by <a href="https://github.com/researchbyayan" target="_blank" rel="noopener">Mohammed Ayan Mahmood</a>. MIT licensed. Part of <a href="https://labezhq.github.io/" target="_blank" rel="noopener">LabEZ</a>.</p>
+  <p><a href="https://github.com/researchbyayan/ChemEZ" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/researchbyayan/ChemEZ/releases" target="_blank" rel="noopener">Releases</a> · <a href="https://github.com/researchbyayan/ChemEZ/blob/main/docs/PRIVACY.md" target="_blank" rel="noopener">Privacy</a> · <a href="https://github.com/researchbyayan/ChemEZ/issues" target="_blank" rel="noopener">Feedback</a></p>
+  <div class="launch-badges"><a href="https://www.producthunt.com/products/chemez?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-chemez" target="_blank" rel="noopener noreferrer"><img alt="ChemEZ on Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1299602&amp;theme=dark&amp;t=1793719261006"></a><a href="https://devhunt.org/tool/chemez" target="_blank" rel="noopener noreferrer"><img src="https://devhunt.org/badge/chemez.svg" alt="ChemEZ featured on DevHunt" width="220" height="54" loading="lazy"></a>
+<a href="https://publikhq.com/chemez" target="_blank" rel="noopener noreferrer" title="ChemEZ on publik"><img src="/chemez/assets/featured-on-publik.svg" alt="ChemEZ - Featured on publik" width="220" height="54" loading="lazy"></a></div>
+</footer>
+
+<script>
+const T = [
+  ['01-aspirin', 'Molecules: a validated 2D drawing with its name and formula, right inside the answer.'],
+  ['07-3d', 'Structure Explorer: functional groups, partial charges, properties, InChI and a 3D view.'],
+  ['02-grignard', 'Reactions: reactants, reagents and products laid out as one scheme.'],
+  ['03-sn2', 'Mechanisms: curved arrows, lone pairs, bond changes and a family badge.'],
+  ['04-resonance', 'Resonance: every contributor, with the arrows that connect them.'],
+  ['06-spectra-graph', 'Spectra: peak tables plotted as labelled IR, NMR and MS graphs.'],
+  ['00-home', 'Workspace: named chats, search, a structure library and suggested follow-ups.']
+];
+const img = document.getElementById('tour-img'), cap = document.getElementById('tour-cap');
+const tabs = [...document.querySelectorAll('.tabs button')];
+function show(i) { img.src = '/chemez/img/' + T[i][0] + '.jpg'; img.alt = T[i][1]; cap.textContent = T[i][1]; tabs.forEach((b, j) => b.setAttribute('aria-selected', String(i === j))); }
+tabs.forEach(b => b.addEventListener('click', () => show(+b.dataset.i)));
+T.forEach(t => { const p = new Image(); p.src = '/chemez/img/' + t[0] + '.jpg'; });
+show(0);
+</script>
+</body>
+</html>

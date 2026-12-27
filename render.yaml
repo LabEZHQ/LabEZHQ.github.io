@@ -1,4 +1,4 @@
-# Serves this site at https://labezhq.onrender.com. BioEZ's page is in public/bioez.
+# Serves this site at https://labezhq.onrender.com. BioEZ's page is in public/bioez, ChemEZ's in public/chemez.
 services:
   - type: web
     name: labezhq
