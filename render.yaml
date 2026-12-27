@@ -7,3 +7,10 @@ services:
     branch: main
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
+    routes:
+      - type: redirect
+        source: /bioez
+        destination: /bioez/
+      - type: rewrite
+        source: /bioez/*
+        destination: https://bioez-web.onrender.com/bioez/*
