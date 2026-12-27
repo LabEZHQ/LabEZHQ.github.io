@@ -1,0 +1,9 @@
+# Serves this site at https://labezhq.onrender.com. BioEZ's page is in public/bioez.
+services:
+  - type: web
+    name: labezhq
+    runtime: static
+    repo: https://github.com/LabEZHQ/LabEZHQ.github.io
+    branch: main
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
