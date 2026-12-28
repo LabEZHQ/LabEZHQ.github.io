@@ -1,4 +1,4 @@
-# Serves this site at https://labezhq.onrender.com. BioEZ's page is in public/bioez, ChemEZ's in public/chemez.
+# Serves this site at https://labezhq.onrender.com. /bioez and /chemez are the apps themselves, on their own Render services.
 services:
   - type: web
     name: labezhq
@@ -14,3 +14,9 @@ services:
       - type: rewrite
         source: /bioez/*
         destination: https://bioez-web.onrender.com/bioez/*
+      - type: redirect
+        source: /chemez
+        destination: /chemez/
+      - type: rewrite
+        source: /chemez/*
+        destination: https://chemez-web.onrender.com/chemez/*
