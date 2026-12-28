@@ -2270,5 +2270,3 @@ main > .section:not(.hero) {
 .solution-card--app { position:relative }
 .solution-card__link { color:inherit; text-decoration:none }
 .solution-card__link::after { content:""; position:absolute; inset:0; border-radius:inherit }
-.web-link { position:relative; z-index:1; align-self:flex-start; margin-top:22px; padding:8px 15px; border:1px solid #ffffff2e; border-radius:999px; background:#ffffff0d; color:inherit; font-size:13px; text-decoration:none; transition:background .2s, border-color .2s }
-.web-link:hover, .web-link:focus-visible { background:#ffffff1f; border-color:#ffffff59 }
