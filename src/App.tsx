@@ -25,7 +25,7 @@ const nav = [
 const appCards = [
   { name:'MoldEZ', icon:'/apps/moldez.png', href:'https://researchbyayan.github.io/MoldEZ/', blurb:'Measures fungal colonies in Petri dish photos and tracks their growth over time.' },
   { name:'WormEZ', icon:'/apps/wormez.png', href:'https://researchbyayan.github.io/WormEZ/', blurb:'Tracks larval movement in video and turns each path into measurements.' },
-  { name:'BioEZ', icon:'/apps/bioez.png', href:'https://researchbyayan.github.io/BioEZ/', blurb:'Explores biological structures and concepts through interactive visuals.', soon:true },
+  { name:'BioEZ', icon:'/apps/bioez.png', href:'https://researchbyayan.github.io/BioEZ/', blurb:'Explores biological structures and concepts through interactive visuals.', web:'https://labezhq.onrender.com/bioez/' },
   { name:'ChemEZ', icon:'/apps/chemez.png', href:'https://researchbyayan.github.io/ChemEZ/', blurb:'Draws molecules, reactions, mechanisms and spectra as it explains chemistry.' },
 ]
 
@@ -82,12 +82,12 @@ function App() {
 
       <section className="solutions section" id="apps" data-theme="teal">
         <div className="content-width">
-          <div className="section-heading reveal"><div><h2>Our Apps</h2><p>Desktop tools for the lab and the classroom. Each one does one job well and runs on your own computer.</p></div></div>
+          <div className="section-heading reveal"><div><h2>Our Apps</h2><p>Desktop tools for the lab and the classroom. Each one does one job well and runs on your own computer. Some also open right in your browser.</p></div></div>
           <div className="solution-grid">
-            {appCards.map((app) => <a className="solution-card glass-panel reveal" href={app.href} target="_blank" rel="noopener" key={app.name}>
-              <div className="solution-card__body"><div className="solution-card__head"><img className="solution-card__logo" src={app.icon} alt="" width="52" height="52"/><h3>{app.name}</h3></div><p>{app.blurb}</p></div>
-              {app.soon && <span className="soon-badge"><span className="soon-badge__cone" aria-hidden="true">🚧</span>Under construction</span>}
-            </a>)}
+            {appCards.map((app) => <article className="solution-card solution-card--app glass-panel reveal" key={app.name}>
+              <div className="solution-card__body"><div className="solution-card__head"><img className="solution-card__logo" src={app.icon} alt="" width="52" height="52"/><h3><a className="solution-card__link" href={app.href} target="_blank" rel="noopener">{app.name}</a></h3></div><p>{app.blurb}</p></div>
+              {app.web && <a className="web-link" href={app.web} target="_blank" rel="noopener" aria-label={`Open the ${app.name} web app`}>Open Web App</a>}
+            </article>)}
           </div>
         </div>
       </section>
